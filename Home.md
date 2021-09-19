@@ -1,1 +1,51 @@
-Welcome to the testingWebinar wiki!
+
+
+Welcome to the **testingWebinar** wiki!
+
+# Setup
+* Install [node](http://nodejs.org/en) and [npm](http://www.npmjs.com)
+* Install editor (recommended: [Visual Studio Code](http://code.visualstudio.com))
+* Add extension [ava-recipes](https://marketplace.visualstudio.com/items?itemName=YisroelYakovson.ava-recipes)
+
+# Guides
+
+Assertions | &nbsp;
+--- | ---
+For correct input | result-is **2**
+For faulty input | error-assert **3**
+
+&nbsp; | Public | Private
+--- | --- | ---
+To TEST it | test 2 | test-private 4
+To STUB it | stub 5 | stub-private 6
+
+Administrative | &nbsp;
+--- | ---
+To create a project | 1
+To check coverage | (nyc) 7
+
+# Learn More
+
+### Setup
+npm | https://www.npmjs.com/
+--- | ---
+VS Code | https://code.visualstudio.com/
+
+### Main Tools
+NodeJs | https://www.nodejs.org/en
+--- | ---
+TypeScript | https://www.typescriptlang.org
+AVA | https://www.npmjs.com/package/ava
+
+### Other Packages
+sinon | https://www.npmjs.com/package/sinon
+--- | ---
+rewire | https://www.npmjs.com/package/rewire 
+nyc | https://www.npmjs.com/package/nyc 
+Inquirer | https://www.npmjs.com/package/inquirer 
+
+
+
+
+
+
