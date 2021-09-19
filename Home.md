@@ -7,6 +7,10 @@ Welcome to the **testingWebinar** wiki!
 * Install editor (recommended: [Visual Studio Code](http://code.visualstudio.com))
 * Add extension [ava-recipes](https://marketplace.visualstudio.com/items?itemName=YisroelYakovson.ava-recipes)
 
+# Recipes
+
+_Main article: [**Recipes**](https://github.com/YizYah/testingWebinar/wiki/Recipes)_
+
 # Guides
 
 Assertions | &nbsp;
