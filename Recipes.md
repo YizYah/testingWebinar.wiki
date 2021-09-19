@@ -7,14 +7,14 @@ Sometimes also they fail.  But they are useful enough to be shared and followed.
 The current recipes are using AVA, because it has a simple syntax and a low learning curve.
 
 ## Admin Recipes
-* Create a Project
-* Check coverage
+* [Create a Project](https://github.com/YizYah/testingWebinar/wiki/Create-a-Project)
+* [Check Coverage](https://github.com/YizYah/testingWebinar/wiki/Check-for-Coverage)
 
 ## Assertion Recipes
-* Test Public Function
-* Test Error Throwing
-* Test Private Function
+* [Test Public Function](https://github.com/YizYah/testingWebinar/wiki/Test-a-Public-Function)
+* [Test Error Throwing](https://github.com/YizYah/testingWebinar/wiki/Test-a-Thrown-Error)
+* [Test Private Function](https://github.com/YizYah/testingWebinar/wiki/Test-a-Private-Function)
 
 ## Stubbing Recipes
-* Stub Public Function
-* Stub Private Function
+* [Stub Public Function](https://github.com/YizYah/testingWebinar/wiki/Stubbing-Public-Functions)
+* [Stub Private Function](https://github.com/YizYah/testingWebinar/wiki/Stubbing-Private-Functions)
