@@ -1,10 +1,5 @@
 # Steps
 1. Initiate project in directory
-2. Add test runner config (AVA settings in package.json)
-3. Add language config (tsconfig.json)
-
-# Sample
-Step 1:
 ```
 mkdir $NAME
 cd $NAME
@@ -14,8 +9,7 @@ npm i -D  typescript ts-node
 mkdir src
 mkdir test
 ```
-
-Step 2:
+2. Add test runner config (AVA settings in package.json)
 ```
 "ava": {
  "files": [
@@ -29,8 +23,7 @@ Step 2:
  ]
 },
 ```
-
-Step 3:
+3. Add language config (tsconfig.json)
 ```
 {
  "compilerOptions": {
