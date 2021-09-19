@@ -1,10 +1,25 @@
 # Steps 
-1. Declare sandbox 
-2. Require module
-3. Define fake function
-4. Declare stub
-5. Test
-6. Restore sandbox
+1. Declare the sandbox, module and fake function
+```
+const sinon = require('sinon')
+let sandbox = sinon.createSandbox()
+
+const $MODULE$ = require(‘$PATH$’)
+const $FUNC$Fake = ()=> {
+	// replacement code here...
+}
+```
+2. Declare the stub [possibly in `beforeEach`]
+```
+const newStub = sandbox.stub(
+    $MODULE$, ’$FUNC$’
+).callsFake($FUNC$Fake) 
+```
+3. Run test(s) on a function that calls 
+4. Reset sandbox [possibly in `afterEach`]
+```
+sandbox.restore()
+```
 
 # Sample
 Given this source code:
@@ -36,5 +51,6 @@ sandbox.restore()  // [6]
 ```
 
 # Notes
-1. The `stub` and `learn-stub` snippets help to implement this recipe in the `ava-recipes` VS Code extension.
-2. There are cases where stubbing this way won't work.  For instance, using `uuid` and stubbing `v4` won't work, because `v4` is not a typical method.
+* Snippet: `stub`
+* The `stub` and `learn-stub` snippets help to implement this recipe in the `ava-recipes` VS Code extension.
+* There are cases where stubbing this way won't work.  For instance, using `uuid` and stubbing `v4` won't work, because `v4` is not a typical method.
