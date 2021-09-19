@@ -11,7 +11,7 @@ The current recipes are using AVA, because it has a simple syntax and a low lear
 * Check coverage
 
 ## Assertion Recipes
-* Test Function Output
+* Test Public Function
 * Test Error Throwing
 * Test Private Function
 
