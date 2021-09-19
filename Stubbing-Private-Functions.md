@@ -1,9 +1,24 @@
 # Steps
-1. Include rewire + require module
-2. Create fake function
-3. Assign stub
+1. Include rewire and require the module
+```
+const rewire = require('rewire')
+let $MODULE$ = rewire('$PATH’)
+```
+2. Create a stub for the function
+```
+const $FUNC$Fake = ()=> {
+	// replacement code here...
+}
+```
+3. Typically in a `beforeEach`, assign the stub to the private function with __set__
+```
+const revert = $MODULE$.__set__('$FUNC$', $FUNC$Fake )
+```
 4. Run tests
 5. Restore module
+```
+revert()
+```
 
 # Sample
 Given this source code: 
@@ -31,4 +46,4 @@ t.is(result, 10)
 ```
 
 # Notes
-
+* Snippet: `stub-private`
