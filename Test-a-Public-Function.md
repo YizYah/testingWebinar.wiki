@@ -13,7 +13,12 @@ import test from 'ava'
 test('description', t => {
 })
 ```
-5. Run `result-is`
+5.  Add calls and assertions inside function e.g.
+```
+const result = func(a)
+t.is(result, x);
+```
 
 # Notes
+* Snippets: `test/result-is`
 
