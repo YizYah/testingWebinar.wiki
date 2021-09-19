@@ -20,5 +20,5 @@ t.is(result, x);
 ```
 
 # Notes
-* Snippets: `test/result-is`
+* Snippet: `test/result-is`
 
