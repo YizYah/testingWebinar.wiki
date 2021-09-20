@@ -9,7 +9,7 @@ npm i -D  typescript ts-node
 mkdir src
 mkdir test
 ```
-2. Add test runner config (AVA settings in package.json)
+2. Add test runner config ([AVA](https://www.npmjs.com/package/ava) settings in `package.json`)
 ```
 "ava": {
  "files": [
@@ -23,7 +23,7 @@ mkdir test
  ]
 },
 ```
-3. Add language config (tsconfig.json)
+3. Add language config (`tsconfig.json`)
 ```
 {
  "compilerOptions": {
