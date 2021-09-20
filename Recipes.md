@@ -4,7 +4,7 @@ Welcome to the _**recipes**_ main page.  We are striving to create a separate pa
 
 In general, by "recipe" we mean basic steps to reach common goals.  As with cooking recipes, different cooks will prefer different approaches, and they all might have advantages.
 
-Sometimes also they fail.  But they are useful enough to be shared and followed.
+Just some fair warning: sometimes they might fail.  But they are useful enough to be shared and followed.
 
 The current recipes are using AVA, because it has a simple syntax and a low learning curve.
 
