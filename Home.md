@@ -30,20 +30,22 @@ To check coverage | (nyc) 7
 
 # Learn More
 
-### Setup
-npm | https://www.npmjs.com/
+Setup | &nbsp;
 --- | ---
+npm | https://www.npmjs.com/
 VS Code | https://code.visualstudio.com/
 
-### Main Tools
-NodeJs | https://www.nodejs.org/en
+
+Main Tools | &nbsp;
 --- | ---
+NodeJs | https://www.nodejs.org/en
 TypeScript | https://www.typescriptlang.org
 AVA | https://www.npmjs.com/package/ava
 
-### Other Packages
-sinon | https://www.npmjs.com/package/sinon
+
+Other Packages | &nbsp;
 --- | ---
+sinon | https://www.npmjs.com/package/sinon
 rewire | https://www.npmjs.com/package/rewire 
 nyc | https://www.npmjs.com/package/nyc 
 Inquirer | https://www.npmjs.com/package/inquirer 
