@@ -1,4 +1,4 @@
-Welcome to the recipes main page.  We are striving to create a separate page for each, for simple reference and maintenance.
+Welcome to the _**recipes**_ main page.  We are striving to create a separate page for each, for simple reference and maintenance.
 
 In general, by "recipe" we mean basic steps to reach common goals.  As with cooking recipes, different cooks will prefer different approaches, and they all might have advantages.
 
