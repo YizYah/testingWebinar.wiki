@@ -1,5 +1,5 @@
 # Steps
-1. Install nyc
+1. Install [nyc](https://www.npmjs.com/package/nyc)
 ```
 npm i -D nyc
 ```
