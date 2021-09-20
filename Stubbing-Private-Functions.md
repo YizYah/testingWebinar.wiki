@@ -1,5 +1,5 @@
 # Steps
-1. Include rewire and require the module
+1. Include [rewire](https://www.npmjs.com/package/rewire) and require the module
 ```
 const rewire = require('rewire')
 let $MODULE$ = rewire('$PATH’)
