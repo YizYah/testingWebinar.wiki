@@ -52,5 +52,5 @@ sandbox.restore()  // [6]
 
 # Notes
 * Snippet: `stub`
-* The `stub` and `learn-stub` snippets help to implement this recipe in the `ava-recipes` VS Code extension.
+* The `stub` and `learn-stub` snippets help to implement this recipe in the [ava-recipes](https://marketplace.visualstudio.com/items?itemName=YisroelYakovson.ava-recipes) VS Code extension.
 * There are cases where stubbing this way won't work.  For instance, using `uuid` and stubbing `v4` won't work, because `v4` is not a typical method.
