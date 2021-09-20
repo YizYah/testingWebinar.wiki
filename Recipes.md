@@ -6,7 +6,7 @@ In general, by "recipe" we mean basic steps to reach common goals.  As with cook
 
 Just some fair warning: sometimes they might fail.  But they are useful enough to be shared and followed.
 
-The current recipes are using AVA, because it has a simple syntax and a low learning curve.
+The current recipes are using [AVA](https://www.npmjs.com/package/ava), because it has a simple syntax and a low learning curve.
 
 ## Admin Recipes
 * [Create a Project](https://github.com/YizYah/testingWebinar/wiki/Create-a-Project)
