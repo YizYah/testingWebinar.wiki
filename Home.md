@@ -22,8 +22,8 @@ For faulty input | error-assert **3**
 
 &nbsp; | :red_circle: Public | :large_blue_circle: Private
 --- | --- | ---
-To TEST it | test 2 | test-private 4
-To STUB it | stub 5 | stub-private 6
+To **test** it | test 2 | test-private 4
+To **stub** it | stub 5 | stub-private 6
 
 :white_check_mark: Administrative | &nbsp;
 --- | ---
