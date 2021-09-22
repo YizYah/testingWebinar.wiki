@@ -1,3 +1,5 @@
+![stub-public](https://lh6.googleusercontent.com/z0pTxX0iILo_PpMv7QIRcWQNPRykAZpkWQzcpEAXZvhL4f8SIGNmJEoZgIqzSyJiQDUc_Nx4aFMtL01RnWZuim2kF04w6rXqyFKMo4faKJH_891iAFKQVtkw4C6fPYCyB3SvBnu2=s0)
+
 # Steps 
 1. Declare the sandbox, module and fake function
 ```
