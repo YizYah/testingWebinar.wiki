@@ -9,13 +9,22 @@ const $FUNC$Fake = ()=> {
 	// replacement code here...
 }
 ```
+
+***
+
 2. Declare the stub [possibly in `beforeEach`]
 ```
 const newStub = sandbox.stub(
     $MODULE$, ’$FUNC$’
 ).callsFake($FUNC$Fake) 
 ```
+
+***
+
 3. Run test(s) on a function that calls 
+
+***
+
 4. Reset sandbox [possibly in `afterEach`]
 ```
 sandbox.restore()
