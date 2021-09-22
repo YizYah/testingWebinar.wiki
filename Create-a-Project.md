@@ -9,6 +9,12 @@ npm i -D  typescript ts-node
 mkdir src
 mkdir test
 ```
+:heavy_check_mark: This creates the directory sample and moves into it. Then it initializes the node package manager, sets up [AVA](https://www.npmjs.com/package/ava), and the language [Typescript](https://www.typescriptlang.org/). Lastly, it creates two empty directories `src` and `test` for all of our code.
+
+
+***
+
+
 2. Add test runner config ([AVA](https://www.npmjs.com/package/ava) settings in `package.json`)
 ```
 "ava": {
@@ -23,6 +29,9 @@ mkdir test
  ]
 },
 ```
+
+***
+
 3. Add language config (`tsconfig.json`)
 ```
 {
