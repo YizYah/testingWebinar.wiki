@@ -8,6 +8,10 @@ Just some fair warning: sometimes they might fail.  But they are useful enough t
 
 The current recipes are using [AVA](https://www.npmjs.com/package/ava), because it has a simple syntax and a low learning curve.
 
+
+***
+
+
 ## Admin Recipes
 * [Create a Project](https://github.com/YizYah/testingWebinar/wiki/Create-a-Project)
 * [Check Coverage](https://github.com/YizYah/testingWebinar/wiki/Check-for-Coverage)
