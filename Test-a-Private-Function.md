@@ -4,11 +4,17 @@
 const rewire = require('rewire')
 let $MODULE$ = rewire('$PATH$')
 ```
+
+***
+
 2. Declare a stub for testing
 ```
 const $FUNCTION$Stub =
 app.__get__('$FUNCTION$')
 ```
+
+***
+
 3. Run the stub in a normal test, e.g.
 ```
 const result = $FUNCTION$Stub()
