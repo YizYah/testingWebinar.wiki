@@ -50,7 +50,7 @@ AVA | https://www.npmjs.com/package/ava
 sinon | https://www.npmjs.com/package/sinon
 rewire | https://www.npmjs.com/package/rewire 
 nyc | https://www.npmjs.com/package/nyc 
-Inquirer | https://www.npmjs.com/package/inquirer 
+inquirer | https://www.npmjs.com/package/inquirer 
 
 
 
