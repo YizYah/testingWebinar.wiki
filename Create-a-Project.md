@@ -1,3 +1,5 @@
+![create-project](https://lh6.googleusercontent.com/h52DViZn7wxvJ3uYgbKKUwfgf6Z5MQ9tB0nLV31NHT5jdZAplptpcEmqWmXi1Z1MwRgv1YeVcUHFtAMCKhfJGfFbxTmam8usSkobnAHBl8bvSIK-Kgoqwr8uh-t_BfpetGCZmRUj=s0)
+
 # Steps
 1. Initiate project in directory
 ```
