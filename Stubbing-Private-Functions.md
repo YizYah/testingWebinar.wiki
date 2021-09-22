@@ -1,3 +1,5 @@
+![stub-private](https://lh6.googleusercontent.com/ja_Wa0YWf_i4F1EOGjQ1TaI-0iyYLGeUfG4Yd74HwM1PUEKf4MOT8UayApSl14XNAVjAnDK3sfghfwOIcqZGluEsjVirtO9KvptopzHprZ1Zunu0uu5SX0BqL9TRxT9kYRfnCc8M=s0)
+
 # Steps
 1. Include [rewire](https://www.npmjs.com/package/rewire) and require the module
 ```
