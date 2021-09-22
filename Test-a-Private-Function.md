@@ -1,3 +1,5 @@
+![test-a-private-function](https://lh4.googleusercontent.com/YlrgRIrdtQ0EVJBhfm64CW4IWup2L18d-hHj_PvDX2tKsN_xQNgp2RgSTTKljCA4L6RZ7_kAP3aTkDq4610kZynvm5j8pMj_B7Q6XkwysX2xtLZPFsh_O4VQFXM8hU3EjycFPhtO=s0)
+
 # Steps
 1. Include [rewire](https://www.npmjs.com/package/rewire) and use for module
 ```
