@@ -4,17 +4,29 @@
 const rewire = require('rewire')
 let $MODULE$ = rewire('$PATH’)
 ```
+
+***
+
 2. Create a stub for the function
 ```
 const $FUNC$Fake = ()=> {
 	// replacement code here...
 }
 ```
+
+***
+
 3. Typically in a `beforeEach`, assign the stub to the private function with __set__
 ```
 const revert = $MODULE$.__set__('$FUNC$', $FUNC$Fake )
 ```
+
+***
+
 4. Run tests
+
+***
+
 5. Restore module
 ```
 revert()
