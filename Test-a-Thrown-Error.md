@@ -5,6 +5,9 @@ const error = t.throws(() => {
 fn();
 })
 ```
+
+***
+
 2. Create a test
 ```
 t.regex(error.message, /$regex$/);
