@@ -32,6 +32,8 @@ mkdir test
 },
 ```
 
+:heavy_check_mark: Go to **extensions** on VS Code and look for `ava-recipes` then install it. This will allow you to easily add snippets by typing the keywords. It automatically fills in the information you need.
+
 ***
 
 3. Add language config (`tsconfig.json`)
@@ -51,6 +53,7 @@ mkdir test
  ]
 }
 ```
+:heavy_check_mark: This step will create the file exactly as it appears on the recipe.
 
 # Notes 
 * Prerequisite: [node](http://nodejs.org/en) should be installed
