@@ -1,4 +1,4 @@
-![unittesting](https://lh3.googleusercontent.com/GCNa-AzJAFVOopP3j_R96qJb-D6--DymE6U5OK8RR1pYZ8vxR_aJKwtF3WR4HANOkf8VoMxD4nuDH8GSi1mV9EiS5cMiuAur42JSR8aokXt1oGPn61PzzL0TpN3-fpBh-P2aoVWJ=s0)
+![unittesting](https://lh3.googleusercontent.com/HVGupYapuw3NFAKELp_aj2IWTXwS56P1BsiB9Dum3LcNPhufU8C4P5DiSdO3YLk0ORb48SrwR9gZPMNiE6Gu5J10HT1Ae1dopiYRkfOsxtznXjymcq9SpeXQwx3rLmjSoamGfhX2jl4slzDH_7HSPbOTN8hPHNoqOAUx7acXfv-e77IWcYkMXssyV5eF-A9WoGjoSWf92jWulln31sXBFN-mcZjRbE0NqeeYQx4h0ECqJ88IuQ_xoRa1vnu3It0UdHiJY9BTu5QLQHcPzmkZ2__4oHUoXC2zvAWWvTMVnNLFTgsJcxLme3AGunrzVaT71czGkhQbRLMpvMNnGJfdJGMykiP9s-2smBl-xHsSUs88qpxhtp6XSb8qtWuyDJDjpfvVyshlL2qPg61B0RY743ISClMVWVa5bveuF5ZZQl3bXsrQoGI1xU4NM7Q4zSNXlg3jtlrfe_RFws2IGnjmKn8HXOS69GgUaHaQNukjafKI5Kzl3CTb1ZWqIbmgLwN4JkYYGrdllO_yhLwTJndQZHRtmOhNGs7u9_G0CUZwH36DMZ5mSGw50Th_ZPk1AZ4QCZ3_yqjWcI5oZcxqiKDNuAeD9dHuovI3WpIAXiEyDwp6hYR-AHMDRKkAxjEDOE9cBlpUQNymdIvzMpnJ3BV7-ZApHnxvBOYAKowcoZpNrAWZJf0Ze2C-BXx_tpdkptS-a0t69gt9JUJVtpPMV_0XL2M=s350-no?authuser=0)
 
 Welcome to the **testingWebinar** wiki! :wave:
 
@@ -10,6 +10,8 @@ In here you will find all the resources you'll need relevant to the Unit Testing
 * Add extension [ava-recipes](https://marketplace.visualstudio.com/items?itemName=YisroelYakovson.ava-recipes)
 
 # Recipes
+
+![recipes-s](https://lh3.googleusercontent.com/pw/AM-JKLUiS7tk_kd6po8Y9fW6-r4Dvw8U1aobrY4JtyCCR1KF3-ePXFk2MLjvH7dPvIcDaM9rAE3TjZKtwU5pF8ifPQnC2Off4wkzcqqYolh61XmMXMT_76aHVO79QAbqZCBHnvBadof0kylWwbTKojvjeRff=s200-no?authuser=0)
 
 _Main article: [**Recipes**](https://github.com/YizYah/testingWebinar/wiki/Recipes)_
 
