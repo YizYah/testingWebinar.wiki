@@ -5,6 +5,9 @@ Welcome to the **testingWebinar** wiki! :wave:
 In here you will find all the resources you'll need relevant to the Unit Testing classes.
 
 # Setup
+
+[<img src="https://lh3.googleusercontent.com/2OqDyOkRMtAZ6HpsrKpiZE4gPqnHQNFed_zei2KJGB_Tg7-G9oj2rXL4o6eQ3Vnxn1stg_AObuO-00_HV8uyb7kvEbpTFZ6AoAurHM_Vx11DO-hSTgwXqZqdQ_7Mwl16u2P6Llmztpn2H3hMhSimzzHM1e2jUOrZs5kXCTn4NJqaAe99EtdvoAz558kTROD-aYozdjxyLycV3uCui2ynI3QoVwn1nTQ3FgUqWqWfE1cUTOwhomqlrf7PggDmMTG67tNupBM4niibtvniGao3aXpUiPOu_B2KB_5BQEDGzKCrBx4oux6lGOJ-hsWdyNr7vvSO052VX5qRqMl0I6VlRKPnfYfjP-JZXZUk1nmJ9Zp9W0_YtSQ8BdPUpM3Rfmxeug4Yg3Rrmn3ejFIJniW9UZgOX_H6f70YeGXtGlYOUvcCTWneR5nokIvFhnL2l5T3ya_W77FbhIDGLe1PyWaCJlmMzSoxVzb6hVFTMjBTWBepN0MtA1nahCv5X8-8C2xZ1PYspAIQIfuZsI1R7Z6RJwrA_CP2aQ3bAuEJOof0gyor2HyBvnhQfv4nvx-AsVMkYZviNvKIswYoGhTmAKqbVY_iB3WRtGDJrTc4w-uOaKL3SxeAHFYfnE2dobmd8KTGFsyyMQlHde7Ad3Mm-WKjVFgms4w-8-qVR8RWJL6PSDe_vylMC7tFzAtE0o2Ja2ZCJrLp6r4_3FIndHngdFthRI8=w300-h212-no?authuser=0" width="250"/>](setup-img)
+
 * Install [node](http://nodejs.org/en) and [npm](http://www.npmjs.com)
 * Install editor (recommended: [Visual Studio Code](http://code.visualstudio.com))
 * Add extension [ava-recipes](https://marketplace.visualstudio.com/items?itemName=YisroelYakovson.ava-recipes)
