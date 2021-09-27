@@ -1,4 +1,4 @@
-[<img src="https://lh6.googleusercontent.com/zMrwt0QOzIOhqawkeXcneu1jmlZS6orCz_D3U4s7YounQu-wp6pGyLX5H4feGVTegXH2HGaxBAdHcXTDAcWbam7dHcgEf5cVCCSYS1L7Vx4EWiZ4odzYR56s2vNcT7yFmzeJGwgs=s0" width="600"/>](source)
+[<img src="https://lh6.googleusercontent.com/zMrwt0QOzIOhqawkeXcneu1jmlZS6orCz_D3U4s7YounQu-wp6pGyLX5H4feGVTegXH2HGaxBAdHcXTDAcWbam7dHcgEf5cVCCSYS1L7Vx4EWiZ4odzYR56s2vNcT7yFmzeJGwgs=s0" width="600"/>](wiki-banner)
 
 Welcome to the **testingWebinar** wiki! :wave:
 
