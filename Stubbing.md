@@ -10,7 +10,7 @@ const rewire = require('rewire')
 
 ***
 
-2. Define a fake version of the function
+2. Define a fake version of the function.
 ```
 const $FUNC$Fake = ()=> {
 	// replacement code here...
@@ -19,15 +19,15 @@ const $FUNC$Fake = ()=> {
 
 ***
 
-3. import the file to test using rewire
+3. Import the file to test using rewire.
 
 ***
 
-4. set the function to its fake version
+4. Set the function to its fake version.
 
 ***
 
-5. test normally
+5. Test normally.
 
 
 # Sample
