@@ -16,6 +16,6 @@ If, at the end, you still don't have an answer, the final step will be to "punt"
 
 4. **_Minimize_**: Remove any code not relevant to the failure to make a minimized file.
 
-5. **_Punt!_**:  Submit the minimized file to the punt channel and move on.  You can replace `test(...)` with `test.skip(...)` to disable that test until you get an answer.  Alternatively, you can try posting in a public forum such as StackOverflow. If you've done the above steps correctly, you should have a nice minimal sample to include when you ask.
+5. **_Punt!_**:  Submit the minimized file to the [**punt** channel on Discord](https://discord.com/invite/rNz9HfQWYD) and move on.  You can replace `test(...)` with `test.skip(...)` to disable that test until you get an answer.  Alternatively, you can try posting in a [public forum such as StackOverflow](https://stackoverflow.com/). If you've done the above steps correctly, you should have a nice minimal sample to include when you ask.
 
 # Sample
