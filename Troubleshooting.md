@@ -4,12 +4,16 @@ If, at the end, you still don't have an answer, the final step will be to "punt"
 
 # Steps
 
-1. **_Refactor_** Modify your code until you have a minimal failing function.  You can do so quickly by extracting a dependent function that simply performs the failing step and that is called by your main function.
-2. **_Scratch Test_** Copy your test into a scratch version.
-3. **_Single file_**: replace you import of the function in the scratch test with the actual function code and any of it's dependencies.  
-   * If you were using rewire, replace any dependency with it's rewired version.
+1. **_Refactor_**: Modify your code until you have a minimal failing function.  You can do so quickly by extracting a dependent function that simply performs the failing step and that is called by your main function.
+
+2. **_Scratch Test_**: Copy your test into a scratch version.
+
+3. **_Single file_**: Replace your import of the function in the scratch test with the actual function code and any of its dependencies.  
+   * If you were using rewire, replace any dependency with its rewired version.
    * Otherwise, copy over the definitions for any dependent functions.
-4. **_Minimize_**: remove any code not relevant to the failure to make a minimized file
-5. **_Punt!_**  Submit the minimized file to the punt channel and move on.  You can replace `test(...)` with `test.skip(...)` to disable that test until you get an answer.  Alternatively, you can try posting in a public forum such as StackOverflow. If you've done the above steps correctly, you should have a nice minimal sample to include when you ask.
+
+4. **_Minimize_**: Remove any code not relevant to the failure to make a minimized file.
+
+5. **_Punt!_**:  Submit the minimized file to the punt channel and move on.  You can replace `test(...)` with `test.skip(...)` to disable that test until you get an answer.  Alternatively, you can try posting in a public forum such as StackOverflow. If you've done the above steps correctly, you should have a nice minimal sample to include when you ask.
 
 # Sample
