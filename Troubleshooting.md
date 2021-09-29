@@ -1,0 +1,15 @@
+If you do not know why a test is failing, *never* just stare at it trying to figure out why.  That's where you lose the most time.  Instead, follow these concrete steps.
+
+If, at the end, you still don't have an answer, the final step will be to "punt" it to us for some feedback.  But usually, you will probably figure out the problem before then.
+
+# Steps
+
+1. **_Refactor_** Modify your code until you have a minimal failing function.  You can do so quickly by extracting a dependent function that simply performs the failing step and that is called by your main function.
+2. **_Scratch Test_** Copy your test into a scratch version.
+3. **_Single file_**: replace you import of the function in the scratch test with the actual function code and any of it's dependencies.  
+   * If you were using rewire, replace any dependency with it's rewired version.
+   * Otherwise, copy over the definitions for any dependent functions.
+4. **_Minimize_**: remove any code not relevant to the failure to make a minimized file
+5. **_Punt!_**  Submit the minimized file to the punt channel and move on.  You can replace `test(...)` with `test.skip(...)` to disable that test until you get an answer.
+
+# Sample
