@@ -1,3 +1,5 @@
+[<img src="https://lh6.googleusercontent.com/O7ruFkNzZ3rUMbygmq8quUOVLa0AmenUAJ4Xi0y78TwJleVbJhBT3CR7Yz9yd0qBvdiCB1MKHl7DNKnIMU6ggAYLln7qk5ItBlyLFZTRK8pYGVJmHUgC9CLfxZNR01lIMqRUjav3=s0" width="500"/>](more-img)
+
 If you do not know why a test is failing, *never* just stare at it trying to figure out why.  That's where you lose the most time.  Instead, follow these concrete steps.
 
 If, at the end, you still don't have an answer, the final step will be to "punt" it to us for some feedback.  But usually, you will probably figure out the problem before then.
