@@ -7,5 +7,4 @@ Here you will find all the resources you'll need relevant to the Unit Testing cl
 * [**Setup**](https://github.com/YizYah/testingWebinar/wiki/Setup)
 * [**Recipes**](https://github.com/YizYah/testingWebinar/wiki/Recipes)
 * [**Guides**](https://github.com/YizYah/testingWebinar/wiki/Guides)
-* [**Troubleshooting**](https://github.com/YizYah/testingWebinar/wiki/Troubleshooting)
 * [**Links**](https://github.com/YizYah/testingWebinar/wiki/Links)
