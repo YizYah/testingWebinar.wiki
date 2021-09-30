@@ -1,6 +1,6 @@
-[<img src="https://lh3.googleusercontent.com/OcpfW1M1EWHh4UX8NNET0MfXBBYnfOGUiYijgoR5e8Q4IYNhEUFLfBj2vL1DwcKaU5M46iBCp9gt-dz6sxg1SUsmCAiFIt9eaGzFPewTGzvkplsyPIyf0lcs2bkRGE13RXUBkDSe=s0" width="500"/>](more-img)
+[<img src="https://lh6.googleusercontent.com/31PPvdKh5pNe87gcuEJQDqCpJB0bZcJPgc-7TxTReIMuitj23pvRSy7nA0R0zXC0l23qwWUJQm3HviZzm5ZoBsoxrKEYD1hMbEWmswh-fXmObM84TNtWnB4RYSADFdPoRNByZL1r=s0" width="500"/>](more-img)
 
-unlock: Setup | &nbsp;
+:unlock: Setup | &nbsp;
 --- | ---
 npm | https://www.npmjs.com/
 VS Code | https://code.visualstudio.com/
