@@ -47,21 +47,21 @@ exports.x = x
 Here's a test that applies these steps:
 ```
 import test from 'ava'
-const rewire = require('rewire') // 1: include rewire
+const rewire = require('rewire') // 1: Include rewire
 
-const v4Fake = () => { // 2: define a fake version
+const v4Fake = () => { // 2: Define a fake version
   return 'random123ABC'
 }
 
-const x = rewire('../src/x') // 3: import the file to test using rewire
+const x = rewire('../src/x') // 3: Import the file to test using rewire
 
-updateJsonForType.__set__('uuid', {  // 4: set the function to its fake version
+updateJsonForType.__set__('uuid', {  // 4: Set the function to its fake version
   v4: v4Fake
 })
 
 const expected = 'foo-random123ABC'
 
-test('x', t => { // 5: test normally
+test('x', t => { // 5: Test normally
   const result = x.x('foo')
   t.like(result, expected)
 })
