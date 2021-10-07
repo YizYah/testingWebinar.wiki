@@ -5,68 +5,84 @@ To stub a function or a constant in a file, you can use the [rewire](https://www
 The stubbed function or constant could be locally defined or imported.
 
 # Steps
-1. Include [rewire](https://www.npmjs.com/package/rewire) 
+1. Include [proxyquire](https://www.npmjs.com/package/proxyquire 
 ```
-const rewire = require('rewire')
+const proxyquire = require('proxyquire')
 ```
 
 ***
 
 2. Define a fake version of the function.
 ```
-const $FUNC$Fake = ()=> {
-	// replacement code here...
+const slowFake = ()=> {
+    return “abc123”
 }
+
 ```
 
 ***
 
-3. Import the file to test using rewire.
+3. Import the file to test using proxyquire.
+
+`const xModule = proxyquire('../src/x', { 
+   'slowMod': {`
 
 ***
 
 4. Set the function to its fake version.
 
+`slow: slowFake
+   }
+});
+
+const {x} = xModule
+`
+
 ***
 
 5. Test normally.
+
+`test('x, async t => {
+   const result = await x()
+   t.is(result, “abc123”);
+`
 
 
 # Sample
 
 Given this source file `x.js`:
 ```
-const uuid = require('uuid')
+const {slow} = require('slowMod')
 
-const x = (input) => {
-  return `${input}-${uuid.v4()}`
+async function x (input) {
+  return slow(input)
 }
-exports.x = x
+
 ```
 
 Here's a test that applies these steps:
 ```
-import test from 'ava'
-const rewire = require('rewire') // 1: Include rewire
+const proxyquire = require('proxyquire') // 
 
-const v4Fake = () => { // 2: Define a fake version
-  return 'random123ABC'
+const slowFake = ()=> { 
+    return “abc123”
 }
 
-const x = rewire('../src/x') // 3: Import the file to test using rewire
+const xModule = proxyquire('../src/x', {  
+   'slowMod': {
+       slow: slowFake 
+   }
+});
 
-updateJsonForType.__set__('uuid', {  // 4: Set the function to its fake version
-  v4: v4Fake
-})
+const {x} = xModule
 
-const expected = 'foo-random123ABC'
 
-test('x', t => { // 5: Test normally
-  const result = x.x('foo')
-  t.like(result, expected)
-})
+test('x, async t => {
+   const result = await x()
+   t.is(result, “abc123”);
+
+
 ```
 
 # Notes
 * The `stub` and `learn-stub` snippets help to implement this recipe in the [ava-recipes](https://marketplace.visualstudio.com/items?itemName=YisroelYakovson.ava-recipes) [VS Code](https://code.visualstudio.com/) extension for an imported function.
-* For a private function, use `stub-private` and `learn-stub-private`.
