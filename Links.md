@@ -20,3 +20,4 @@ sinon | https://www.npmjs.com/package/sinon
 rewire | https://www.npmjs.com/package/rewire 
 nyc | https://www.npmjs.com/package/nyc 
 inquirer | https://www.npmjs.com/package/inquirer 
+proxyquire | https://www.npmjs.com/package/proxyquire
