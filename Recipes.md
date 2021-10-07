@@ -13,10 +13,10 @@ The current recipes are using [AVA](https://www.npmjs.com/package/ava), because 
 
 
 ## Beginner's Class Recipes
-1. [Create a Project](https://github.com/YizYah/testingWebinar/wiki/Create-a-Project)
-2. Test a Function
-3. [Test Error Throwing](https://github.com/YizYah/testingWebinar/wiki/Test-a-Thrown-Error)
-4. [Stub a Function](https://github.com/YizYah/testingWebinar/wiki/Stubbing)
-5. [Check Coverage](https://github.com/YizYah/testingWebinar/wiki/Check-for-Coverage)
-6. [Troubleshoot](https://github.com/YizYah/testingWebinar/wiki/Troubleshooting)
+1. [Create a Project](https://github.com/YizYah/testingWebinar/wiki/%5BBeginner%5D-Create-a-Project)
+2. [Test a Function](https://github.com/YizYah/testingWebinar/wiki/%5BBeginner%5D-Test-a-Function)
+3. [Test Error Throwing](https://github.com/YizYah/testingWebinar/wiki/%5BBeginner%5D-Test-a-Thrown-Error)
+4. [Stub a Function](https://github.com/YizYah/testingWebinar/wiki/%5BBeginner%5D-Stub-a-Function)
+5. [Check Coverage](https://github.com/YizYah/testingWebinar/wiki/%5BBeginner%5D-Check-for-Coverage)
+6. [Troubleshoot](https://github.com/YizYah/testingWebinar/wiki/%5BBeginner%5D-Troubleshooting)
 
