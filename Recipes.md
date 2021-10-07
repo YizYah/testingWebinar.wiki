@@ -12,13 +12,11 @@ The current recipes are using [AVA](https://www.npmjs.com/package/ava), because 
 ***
 
 
-## Admin Recipes
-* [Create a Project](https://github.com/YizYah/testingWebinar/wiki/Create-a-Project)
-* [Check Coverage](https://github.com/YizYah/testingWebinar/wiki/Check-for-Coverage)
-* [Troubleshoot](https://github.com/YizYah/testingWebinar/wiki/Troubleshooting)
+## Beginner's Class Recipes
+1. [Create a Project](https://github.com/YizYah/testingWebinar/wiki/Create-a-Project)
+2. Test a Function
+3. [Test Error Throwing](https://github.com/YizYah/testingWebinar/wiki/Test-a-Thrown-Error)
+4. [Stub a Function](https://github.com/YizYah/testingWebinar/wiki/Stubbing)
+5. [Check Coverage](https://github.com/YizYah/testingWebinar/wiki/Check-for-Coverage)
+6. [Troubleshoot](https://github.com/YizYah/testingWebinar/wiki/Troubleshooting)
 
-## Testing Recipes
-* [Test Public Function](https://github.com/YizYah/testingWebinar/wiki/Test-a-Public-Function)
-* [Test Error Throwing](https://github.com/YizYah/testingWebinar/wiki/Test-a-Thrown-Error)
-* [Test Private Function](https://github.com/YizYah/testingWebinar/wiki/Test-a-Private-Function)
-* [Stub Function or Constant](https://github.com/YizYah/testingWebinar/wiki/Stubbing)
