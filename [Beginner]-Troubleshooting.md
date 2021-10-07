@@ -1,4 +1,4 @@
-[<img src="https://lh6.googleusercontent.com/O7ruFkNzZ3rUMbygmq8quUOVLa0AmenUAJ4Xi0y78TwJleVbJhBT3CR7Yz9yd0qBvdiCB1MKHl7DNKnIMU6ggAYLln7qk5ItBlyLFZTRK8pYGVJmHUgC9CLfxZNR01lIMqRUjav3=s0" width="500"/>](more-img)
+[<img src="https://lh4.googleusercontent.com/q0yVF8-cTeRhZrWJXM-_kec5RKhRhS-2GuzdM_G4wZupt8hAhZeKiJzbYJY7-vLietmxPa_yk8SBVNs1E0hnr-8R6XgPq-wZEkjfnn06EdzOvv_Qz5EPqdMc9PKVtxLgYPkLQbIH=s0" width="450"/>](more-img)
 
 If you do not know why a test is failing, *never* just stare at it trying to figure out why.  That's where you lose the most time.  Instead, follow these concrete steps.
 
