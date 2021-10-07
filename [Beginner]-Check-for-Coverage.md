@@ -8,7 +8,7 @@ npm i -D nyc
 
 ***
 
-2. Add `coverage` to scripts
+2. Add coverage to npm scripts
 ```
 "scripts": {
 ...,
@@ -18,7 +18,7 @@ npm i -D nyc
 
 ***
 
-3. Run as needed
+3. Run at command line
 ```
 $ npm run coverage
 ```
