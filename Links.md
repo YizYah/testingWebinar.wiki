@@ -11,6 +11,7 @@ VS Code | https://code.visualstudio.com/
 NodeJs | https://www.nodejs.org/en
 TypeScript | https://www.typescriptlang.org
 AVA | https://www.npmjs.com/package/ava
+ava-recipes | https://marketplace.visualstudio.com/items?itemName=YisroelYakovson.ava-recipes
 
 
 :package: Other Packages | &nbsp;
