@@ -1,4 +1,4 @@
-[<img src="https://lh6.googleusercontent.com/dySPoeWO0QGTO66fC6hdpIJoQRQA8sgXzrc-k1ZNcVHvLAkRtFC--VxXbJ1K8JWgEu3t2Uok4OqjVWpi_ldzm7WAHX-nUTpQPVIMvVT-9ULVHz3kFmnZAewwcpVFlKtMpv0gCwS5=s0" width="450"/>](source)
+[<img src="https://lh4.googleusercontent.com/fGUi1gPa4-p6gbk4B9T9nMkvuELYngwWzuCUpl5EUd9kn1_mauNxKWkeSPDeIkQ44Wpl6bqEuKz_9rk06WliqKXrWtAOnYChKpL7WCBVmP60cZH-nkgAToQzbzKG7JalIa3wp_js=s0" width="450"/>](source)
 
 To stub a function or a constant in a file, you can use the [rewire](https://www.npmjs.com/package/rewire) package in place of require for the file being tested, and then you can use the generated `__set__` method to test it.
 
