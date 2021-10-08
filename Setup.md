@@ -2,4 +2,4 @@
 
 * Install [node](http://nodejs.org/en) and [npm](http://www.npmjs.com)
 * Install editor (recommended: [Visual Studio Code](http://code.visualstudio.com))
-* Add extension [ava-recipes](https://marketplace.visualstudio.com/items?itemName=YisroelYakovson.ava-recipes) and [ava-test-runner](https://marketplace.visualstudio.com/items?itemName=JacekCzapiewski.ava-test-runner)
+* Add extensions [ava-recipes](https://marketplace.visualstudio.com/items?itemName=YisroelYakovson.ava-recipes) and [ava-test-runner](https://marketplace.visualstudio.com/items?itemName=JacekCzapiewski.ava-test-runner)
