@@ -5,12 +5,13 @@
 For correct input | result-is **2**
 For faulty input | error-assert **3**
 
-&nbsp; | :red_circle: Public | :large_blue_circle: Private
---- | --- | ---
-To **test** it | test 2 | test-private 4
-To **stub** it | stub 5 | stub-private 6
+:hammer: Building Tests | &nbsp; 
+--- | --- |
+**Test** it | new 2
+**Stub** it | stub 3
+**Fix** it | 6
 
-:white_check_mark: Administrative | &nbsp;
+:white_check_mark: Administrative Recipes | &nbsp;
 --- | ---
 To create a project | 1
 To check coverage | (nyc) 7
