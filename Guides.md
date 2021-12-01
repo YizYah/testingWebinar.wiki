@@ -3,7 +3,7 @@
 :white_check_mark: Assertions | &nbsp;
 --- | ---
 For correct input | result-is **2**
-For faulty input | error-assert **3**
+For faulty input | throws-assert **3**
 
 :hammer: Building Tests | &nbsp; 
 --- | --- |
