@@ -4,6 +4,6 @@ Welcome to the **testingWebinar** wiki! :wave:
 
 Here you will find all the resources you'll need relevant to the Unit Testing classes:
 
-:wrench: [**Setup**](https://github.com/YizYah/testingWebinar/wiki/Setup) | :closed_book: [**Recipes**](https://github.com/YizYah/testingWebinar/wiki/Recipes)
---- | ---
-:clipboard: [**Guides**](https://github.com/YizYah/testingWebinar/wiki/Guides) | :link: [**Links**](https://github.com/YizYah/testingWebinar/wiki/Links)
+:wrench: [**Setup**](https://github.com/YizYah/testingWebinar/wiki/Setup) | :closed_book: [**Recipes**](https://github.com/YizYah/testingWebinar/wiki/Recipes) | :clipboard: [**Guides**](https://github.com/YizYah/testingWebinar/wiki/Guides)
+--- | --- | ---
+:link: [**Links**](https://github.com/YizYah/testingWebinar/wiki/Links) | :ledger: [**Glossary**](https://github.com/YizYah/testingWebinar/wiki/Glossary) | &nbsp; 
