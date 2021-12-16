@@ -33,7 +33,16 @@ function name(params:type) {
 const result = func(a)
 t.is(result, x);
 ```
+✔️ If it passes then you're good to go.
+
+***
+6. Move the `function` to a new file by refactoring it. Highlight the `function` ➡️ right-click ➡️ `Refactor` ➡️ `Move to a new file`. Move that new file under `src`.
+
+✔️ Notice that the test will still pass even if you move it.
+
+
 
 # Notes
 * Any time you have an npm script, you can put in `npm test -- -w` to launch a watch flag. This will allow `ava` to keep on running and continuously test whenever there are new changes.
+
 
