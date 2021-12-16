@@ -1,5 +1,3 @@
-[<img src="https://lh4.googleusercontent.com/fGUi1gPa4-p6gbk4B9T9nMkvuELYngwWzuCUpl5EUd9kn1_mauNxKWkeSPDeIkQ44Wpl6bqEuKz_9rk06WliqKXrWtAOnYChKpL7WCBVmP60cZH-nkgAToQzbzKG7JalIa3wp_js=s0" width="450"/>](source)
-
 To stub a function or a constant in a file, you can use the [proxyquire](https://www.npmjs.com/package/proxyquire) package in place of _require_ for the file being tested, and then you can use the generated `__set__` method to test it.
 
 The stubbed function or constant could be locally defined or imported.
