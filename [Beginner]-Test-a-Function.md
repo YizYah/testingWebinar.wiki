@@ -1,27 +1,17 @@
-[<img src="https://lh5.googleusercontent.com/Exy4CdxgatM0CV5X9rWlNe4FwBXgmgCZRngjpOIWZEVibNmlp29KuLX1GjC_pMA68vyCWlipHiXGKxHu4jouDjBRNe3wvuqbUCwwMB3B-i1LY7bCO7Wqbe-bAgobmYIvM9xfQvQd=s0" width="450"/>](test-public)
-
-This is the simplest kind of test to do.
-
 # Steps
-1. Create a test file
+
+1. On your directory in VS Code, create `New File` under `test` and make sure the file name ends with `.test.ts` so it matches the formula on `package.json` below:
 ```
 test/**/<name>.test.ts
 ```
 
 ***
 
-2. Import test runner
-```
-import test from 'ava'
-```
+2. Use the snippet `learn-new-normal-test-file`. This imports the test runner `ava` and the test modules if you have them.
 
 ***
 
-3. Import modules
-
-***
-
-4. Create test
+3. Create the test by filling out the fields on the `learn-new-normal-test-file` snippet.
 ```
 test('description', t => {
 })
@@ -29,12 +19,21 @@ test('description', t => {
 
 ***
 
-5.  Run `result-is`
+4. Define your test by creating a function. Use the `function` snippet.
+```
+function name(params:type) {
+    
+}
+```
+
+***
+
+5.  Run the test by typing `npm test` on the terminal.
 ```
 const result = func(a)
 t.is(result, x);
 ```
 
 # Notes
-* Snippet: `test/result-is`
+* Any time you have an npm script, you can put in `npm test -- -w` to launch a watch flag. This will allow `ava` to keep on running and continuously test whenever there are new changes.
 
