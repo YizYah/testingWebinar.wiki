@@ -3,4 +3,4 @@
 * Install [Visual Studio Code](https://code.visualstudio.com/Download)
 * Join [GitHub](https://github.com/)
 * Add [npm and node](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
-* Add extensions on VS Code [ava-recipes](https://marketplace.visualstudio.com/items?itemName=YisroelYakovson.ava-recipes) and [ava-test-runner](https://marketplace.visualstudio.com/items?itemName=JacekCzapiewski.ava-test-runner)
+* Add extensions on VS Code [ava-recipes](https://marketplace.visualstudio.com/items?itemName=YisroelYakovson.ava-recipes) and [ava-launch](https://marketplace.visualstudio.com/items?itemName=YisroelYakovson.ava-launch)
