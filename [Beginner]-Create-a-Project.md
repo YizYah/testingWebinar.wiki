@@ -62,7 +62,6 @@ wget $INT_CONFIG -O int-tests.config.cjs
 
 GIT_IGNORE=https://raw.githubusercontent.com/YizYah/testingWebinar/main/.gitignore
 wget $GIT_IGNORE -O .gitignore
-:heavy_check_mark: This step will create the file exactly as it appears on the recipe.
 ```
 :heavy_check_mark: The following files will show up: `tsconfig.json` `.gitignore` `int-tests.config.cjs`
 
