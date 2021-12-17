@@ -10,7 +10,7 @@ Trivia: "**punt**" is a term that we borrowed from American football. It means _
 
 ![<img src="source" width="150"/>](https://lh6.googleusercontent.com/CtfrNRUYTio5epUb6jEkVsTHHGActIUoBGV4m9KZ7Bfd1w52KCBg_LoNI8awZh9VyeROuOMV3RVJaeWoKaSEabRtiGEXfYdS4QdwLavttk_XbDt-Ojdzy8OFtUBSBgO1ySFT8oQp)
 
-2. **Create scratch Test**: Copy your test into a scratch version.
+2. **Create scratch test**: Copy your test into a scratch version.
 
 3. **Refactor**: Modify your code until you have a minimal failing function.  You can do so quickly by extracting a dependent function that simply performs the failing step and that is called by your main function.
 
