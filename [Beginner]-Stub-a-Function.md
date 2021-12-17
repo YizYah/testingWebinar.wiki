@@ -3,6 +3,7 @@ To stub a function or a constant in a file, you can use the [proxyquire](https:/
 The stubbed function or constant could be locally defined or imported.
 
 # Steps
+
 1. Include [proxyquire](https://www.npmjs.com/package/proxyquire)
 ```
 const proxyquire = require('proxyquire')
@@ -18,7 +19,8 @@ const slowFake = ()=> {
 
 ```
 
-***
+
+
 
 3. Import the file to test using proxyquire.
 
