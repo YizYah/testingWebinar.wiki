@@ -1,5 +1,3 @@
-[<img src="https://lh6.googleusercontent.com/9gF_ephFUyxShJiQVzr5ReEZZzGMxpFLls32wevhsWB1iJfKR0JmH0QqkiBFRUA4FJTmBqt6jgOzoz-yDjjOfnYNzlu0K1MKLsP1N0jN3fmHyanE7hfHKEt_GpOsmwOUnAcMpAO0=s0" width="450"/>](check-coverage)
-
 # Steps
 1. Install [nyc](https://www.npmjs.com/package/nyc)
 ```
@@ -8,19 +6,20 @@ npm i -D nyc
 
 ***
 
-2. Add coverage to npm scripts
+2. Add coverage to npm scripts (on `package.json`)
 ```
 "scripts": {
 ...,
-"coverage": "nyc npm run test"
+"coverage": "nyc npm test",
 }
 ```
 
 ***
 
-3. Run at command line
+3. Run at the command line
 ```
 $ npm run coverage
 ```
 
 # Notes
+✔️ It's not necessary to get 100% coverage, but it's useful to know which lines are not getting coverage.
