@@ -1,6 +1,6 @@
 # Steps
 
-1. On your `.test.ts` file, use the snippet `learn-throws-expect` to assign `error` as a variable. 
+1. On the editor for your `.test.ts` file, use the snippet `learn-throws-expect` to assign `error` as a variable. 
 ```
 const error = t.throws(() => {
 fn();
