@@ -7,6 +7,8 @@ NAME=sample
 ```
 :heavy_check_mark: In this case, `sample` will be our directory name.
 
+![step 1](https://lh4.googleusercontent.com/ycat3VKko3w0hhs9sGYoIIlE3URoJBLlVKgQ75ZXNVah7oxFlXfL5YHPLOF84lfQsBgaGWwLgIGofTDoELXGPYb1qcIHQWN936jKhZCD9gVoNCUMJBEOUcqNUe2Le1__9yOlQ8rt)
+
 ***
 
 
@@ -22,6 +24,8 @@ mkdir test
 ```
 :heavy_check_mark: This creates the directory sample and moves into it. Then it initializes the node package manager, sets up [AVA](https://www.npmjs.com/package/ava), and the language [Typescript](https://www.typescriptlang.org/). Lastly, it creates two empty directories `src` and `test` for all of our code.
 
+![step 2](https://lh4.googleusercontent.com/XWihtKS-eazNWm7a2SWn52_FB2AStSs8HoACY9NpIA6NzzZYHaDCt5jaUY-1Hkv18BKwcdx9Ckte9bPJQfTFplTW3NDZWLtRdquKvBlB9P-tuyGi6vsbh7uqvpBvkis__yYMjRjH)
+
 ***
 
 3. Once done, open up Visual Studio Code. 
@@ -29,6 +33,10 @@ mkdir test
 code .
 ```
 :heavy_check_mark: This will launch VS Code with the `sample` file as defined in Step 1. 
+
+![step 3 a](https://lh3.googleusercontent.com/usuEIwH40EdRQodNm7GLJTyPZMgfkOt3YIownQwXhMVWeqbcGF9w6eDmHFSCxs-sh0jIHe7MeDVL4Hbz-uvCNPPJ0HLSp1NFdDVVs6ICfJDrA0uNYsxZN1urKcjzhHn1CVladWF-)
+
+![step 3 b](https://lh5.googleusercontent.com/rA91X18_1mq3Fnh6C2wN3w57JhlbJ_P5gCbnkSAS_gN3OVmjBLgZKzyIQaQGa0_SY3Txfw2KnKvbvfP3XynEjZmROdoUj3mimnLRD0XU3lwaJ8Yk4QJ6HsaZ3OrRsCktd-NjWBTk)
 
 ***
 
