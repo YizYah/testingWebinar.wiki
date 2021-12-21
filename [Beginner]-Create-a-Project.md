@@ -55,8 +55,11 @@ code .
  ]
 },
 ```
+[<img src="https://lh4.googleusercontent.com/rGBRgLGT0DTn15BgrV76rSsSrTRs5lhDNiB9RRger6HSYU1_ej-oGY3lnJplRSK7LNlFRXEkaJcdmMXWVV9MEvJPEPqXTXD3kUijsajST-Jav8wU2H0TSXKy_y91USwOpEZSe12n" width="500"/>](step4a)
 
 :heavy_check_mark: Go to **extensions** on VS Code and look for `ava-recipes` and `ava-launch` then install them. The former will allow you to easily add snippets by typing the keywords. It automatically fills in the code that you need. The latter is for debugging and running single AVA tests easily using multiple npm scripts. You will need it later.
+
+![step4b](https://lh3.googleusercontent.com/TMQkVLXtLV7FWs6HcaUwLtAhQZxDrV8lat4aK7nhMlRbugcC65o8aAgSFqvnrf6tMhT4YIfJjpPrvk0wXh72b5k6Z5x6jwC8sCnf-4DSW9AY5A795jb6DDzawYEM4yjUqrv0LxLA)
 
 ***
 
