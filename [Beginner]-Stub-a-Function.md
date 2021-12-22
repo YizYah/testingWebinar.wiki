@@ -8,7 +8,7 @@ The stubbed function or constant could be locally defined or imported.
 ```
 const proxyquire = require('proxyquire')
 ```
-
+![step1](https://lh5.googleusercontent.com/CocNjh4cjSJ567RrD_R0BsDPYDyjL67IuTKEfMyhDhvmRrOx_jb-LyTWDDUm2qtXVYXC58BakmMQyb1p7jImdHX-tPcqZNEkLwClufkatdE3gBWyLK9gQQ7Zyn-8uYkX5fp8eEVQ)
 ***
 
 2. Define a fake version of the function.
@@ -18,8 +18,10 @@ const slowFake = ()=> {
 }
 
 ```
+![](https://lh4.googleusercontent.com/jyjr1jfjabSCTMN_arfj2oY1OarRDP5UxmokjczaKbDDcz1cugOHNYOVPs_I_gWr3CWzEPEYljZtuf5m8q2R9XosmnVerkvgFl_SU6K87GnpO9to2XWVqKaYY6vUZCsUCypVjvIQ)
 
 
+***
 
 
 3. Import the file to test using proxyquire.
@@ -28,8 +30,6 @@ const slowFake = ()=> {
 const xModule = proxyquire('../src/x', { 
    'slowMod': {
 ```
-
-***
 
 4. Set the function to its fake version.
 
@@ -41,6 +41,9 @@ slow: slowFake
 const {x} = xModule
 ```
 
+![](https://lh6.googleusercontent.com/ajysnvDhU9k6qT3VFe5UUgEn7Yz3Z5OttaP_ODCZ2vchRAEH4loDfBEoVZFPNiGCmRD5gtv3gtwWb0JWA51XDQk_mrdSZEabOLC2vauFt43bcUeQHO7aCUsE-n9Ww_xJY-npcExW)
+
+
 ***
 
 5. Test normally.
@@ -49,7 +52,7 @@ test('x, async t => {
    const result = await x()
    t.is(result, “abc123”);
 ```
-
+![](https://lh4.googleusercontent.com/xuVsDK0Jmkj4aBqrgEbySX3CYf1HbNb3ShDUS9RChQkYKY5O7nlCyD3R40FlfZSysNA1OP4qbaQmMjNS7CRJbsUND70J9I0rZnRbNgPywH-Il7ZX8mZmTyngp4ClpiB5190-CJeq)
 
 # Sample
 
